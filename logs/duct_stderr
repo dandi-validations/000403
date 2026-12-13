@@ -1,0 +1,14 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 02:47:30,295 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 0
+2026-12-13 02:47:30,295 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.47.27Z-4278.log
+2026-12-13 02:47:31,181 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.47.31Z-4323.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
